@@ -41,6 +41,6 @@ The analysis uses a synthetic e-commerce dataset containing 10,000 original orde
 - `reports/` contains the business and technical reports.
 
 ## Author
-Your Name  
-Aspiring Data Analyst# swiftcart-nigeria-data-analysis
+Victor Akhigbe 
+Data Analyst# swiftcart-nigeria-data-analysis
 End-to-end e-commerce sales and operations analysis using Python and Power BI
