@@ -3,6 +3,10 @@
 ## Project Overview
 This project analyses SwiftCart Nigeria e-commerce transactions to understand sales performance, customer purchasing behaviour, cancellations, returns, and delivery reliability.
 
+## Dashboard Preview
+
+![SwiftCart Executive Overview](images/swiftcart-executive-dashboard.png)
+
 ## Business Problem
 SwiftCart needs to identify the products, channels and locations driving revenue while reducing service issues that may affect customer experience and realised revenue.
 
